@@ -283,6 +283,8 @@ local function unit_information_part_1()
 
     local result = ""
     local span = "<span font_weight='bold'>"
+    result = result .. span .. _"Level:</span> "
+    .. string.format("%u", wml.variables["unit.level"] or 1) .. " \n"
     result = result .. span .. _"Hitpoints:</span> "
     .. string.format("%u/%u", wml.variables["unit.hitpoints"], wml.variables["unit.max_hitpoints"]) .. " \n"
     result = result .. span .. _"Experience:</span> "
