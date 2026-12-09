@@ -281,7 +281,7 @@ local function unit_information_part_1()
     local latent_wrath = wml.get_child(wml.get_child(wml.variables["unit"], "abilities"), "damage", "latent_wrath")
     if latent_wrath ~= nil then wrath = latent_wrath.add end
 
-    local jrpg_level = 0
+    local jrpg_level = 1
     local advancements = wml.array_access.get("unit.modifications.advancement")
     for _, advancement in ipairs(advancements) do
       if advancement.id == "amla_jrpg" then
