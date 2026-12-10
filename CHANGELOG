@@ -4,3 +4,4 @@ version 1.2
 version 1.3
 - Unit information menu can now be accessed even if EQUIPMENT is not defined
 - Add JPRG level in the Unit information menu
+- Add a Status menu during fights if EQUIPMENT is not defined
